@@ -1,4 +1,4 @@
-package com.kaush.androidenterprisestarterkit.ui.theme
+package com.kaush.androidenterprisestarterkit.presentation.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

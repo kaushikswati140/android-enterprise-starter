@@ -1,4 +1,4 @@
-package com.kaush.androidenterprisestarterkit
+package com.kaush.androidenterprisestarterkit.presentation
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

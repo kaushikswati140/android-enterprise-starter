@@ -1,4 +1,4 @@
-package com.kaush.androidenterprisestarterkit.ui.theme
+package com.kaush.androidenterprisestarterkit.presentation.ui.theme
 
 import android.app.Activity
 import android.os.Build
